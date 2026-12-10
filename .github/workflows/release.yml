@@ -38,3 +38,11 @@ jobs:
           if [ -n "$VSCE_PAT" ]; then
             npx --yes @vscode/vsce publish --packagePath *.vsix -p "$VSCE_PAT"
           fi
+
+      - name: Publish to Open VSX
+        env:
+          OVSX_PAT: ${{ secrets.OVSX_PAT }}
+        run: |
+          if [ -n "$OVSX_PAT" ]; then
+            npx --yes ovsx publish *.vsix -p "$OVSX_PAT"
+          fi
