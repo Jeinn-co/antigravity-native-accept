@@ -15,7 +15,7 @@ Auto-accept pending **Google Antigravity** edits in **VS Code** using native edi
 - **Toggle**: Click `Auto-Accept ON` / `OFF` in the status bar, or press `Cmd+Shift+A` (macOS) / `Ctrl+Shift+A` (Windows / Linux).
 - **How it works**: Runs `antigravity.acceptAllChanges`, `antigravity.inlineDiff.acceptAll`, and `antigravity.sideBySide.acceptAll` every 1s when enabled (file diffs only — does not auto-run terminal commands).
 - **Requires**: Official [`google.google-antigravity`](https://marketplace.visualstudio.com/items?itemName=google.google-antigravity) extension in VS Code.
-- **Install**: Install from [Open VSX](https://open-vsx.org/extension/jeinn-co/antigravity-native-accept) (for Antigravity IDE / VSCodium) or the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=jeinn-co.antigravity-native-accept), or download `.vsix` from [Releases](https://github.com/Jeinn-co/antigravity-native-accept/releases) and run `code --install-extension antigravity-native-accept-<version>.vsix`.
+- **Install**: Install from the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=jeinn-co.antigravity-native-accept), or download `.vsix` from [Releases](https://github.com/Jeinn-co/antigravity-native-accept/releases) and run `code --install-extension antigravity-native-accept-<version>.vsix`.
 
 ---
 
@@ -26,7 +26,7 @@ Auto-accept pending **Google Antigravity** edits in **VS Code** using native edi
 - **開關方式**：點右下角狀態列 `Auto-Accept ON` / `OFF`，或按 `Cmd+Shift+A`（macOS）／`Ctrl+Shift+A`（Windows / Linux）。
 - **運作方式**：啟用時每秒呼叫 `antigravity.acceptAllChanges`、`antigravity.inlineDiff.acceptAll`、`antigravity.sideBySide.acceptAll`（只接受檔案編輯 diff，不自動執行終端機指令）。
 - **前置需求**：VS Code 需已安裝官方 `google.google-antigravity` 擴充套件。
-- **安裝方式**：從 [Open VSX](https://open-vsx.org/extension/jeinn-co/antigravity-native-accept)（Antigravity IDE 內建商店）或 [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=jeinn-co.antigravity-native-accept) 安裝，或至 [Releases](https://github.com/Jeinn-co/antigravity-native-accept/releases) 下載 `.vsix` 執行 `code --install-extension antigravity-native-accept-<version>.vsix`。
+- **安裝方式**：從 [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=jeinn-co.antigravity-native-accept) 安裝，或至 [Releases](https://github.com/Jeinn-co/antigravity-native-accept/releases) 下載 `.vsix` 執行 `code --install-extension antigravity-native-accept-<version>.vsix`。
 
 ---
 
