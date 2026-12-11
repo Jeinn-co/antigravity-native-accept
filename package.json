@@ -2,7 +2,7 @@
 	"name": "antigravity-native-accept",
 	"displayName": "Antigravity Auto Accept (Native · No CDP)",
 	"description": "Auto-accept Google Antigravity edits in VS Code via native commands — no CDP, no --remote-debugging-port, 65 lines of auditable MIT JS.",
-	"version": "0.1.6",
+	"version": "0.1.7",
 	"publisher": "jeinn-co",
 	"author": {
 		"name": "Zevi Liao",
